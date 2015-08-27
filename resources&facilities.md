@@ -1,2 +1,4 @@
 
--stackholder: writer, reader, system holder
+-stackholder: 作者, 读者, 系统拥有着
+-需要的设备和资源: 服务器、域名、微信公众账号(服务号)
+-其中，服务器和域名额优先级较高，开发过程中，微信公众账号可暂时使用测试号进行代替
